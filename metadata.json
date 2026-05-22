@@ -1,0 +1,6 @@
+{
+  "name": "Verified Rental Broker & Compliance System",
+  "description": "An advanced broker linking landlords and tenants, with automated AI compliance auditing of ownership deeds, safety certificates, identity documents, and standard tenancy agreements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
